@@ -37,6 +37,8 @@ namespace DepositCalculator
             currencyComboBox.ValueMember = "Id";
 
             _isLoaded = true;
+
+            CalculateFinalAmount();
         }
 
         private void depositAmountNumericUpDown_ValueChanged(object sender, EventArgs e)

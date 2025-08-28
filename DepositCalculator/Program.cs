@@ -1,5 +1,5 @@
 using DepositCalculator.App.InitialDataLoading;
-using DepositCalculator.App.SQLServerRepository;
+using DepositCalculator.App.PredefinedRepository;
 using DepositCalculator.Domain.Data;
 using DepositCalculator.Domain.Interfaces;
 using DepositCalculator.Infrastructure.Database;
@@ -27,9 +27,9 @@ namespace DepositCalculator
                     .FirstOrDefault().ConnectionString);
             });
 
-            services.AddTransient<IGenericRepository<Currency>, SQLServerCurrencyRepository>();
-            services.AddTransient<IGenericRepository<InterestPaymentMethod>, SQLServerInterestPaymentMethodRepository>();
-            services.AddTransient<ILimitSettingsRepository, SQLServerLimitSettingsRepository>();
+            services.AddTransient<IGenericRepository<Currency>, PredefinedCurrencyRepository>();
+            services.AddTransient<IGenericRepository<InterestPaymentMethod>, PredefinedInterestPaymentMethodRepository>();
+            services.AddTransient<ILimitSettingsRepository, PredefinedLimitSettingsRepository>();
 
             services.AddTransient<IInitialDataLoading, InitialDataLoadingService>();
 
@@ -37,6 +37,9 @@ namespace DepositCalculator
 
             var serviceProvider = services.BuildServiceProvider();
 
+            Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(serviceProvider.GetRequiredService<DepositCalculatorForm>());
         }
     }
