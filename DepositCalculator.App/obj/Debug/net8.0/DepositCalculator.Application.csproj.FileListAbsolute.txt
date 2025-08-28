@@ -1,0 +1,17 @@
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Application.deps.json
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Application.dll
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Application.pdb
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Domain.dll
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Infrastructure.dll
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Domain.pdb
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\bin\Debug\net8.0\DepositCalculator.Infrastructure.pdb
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.csproj.AssemblyReference.cache
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.AssemblyInfoInputs.cache
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.AssemblyInfo.cs
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.csproj.CoreCompileInputs.cache
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositC.C13F77D5.Up2Date
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.dll
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\refint\DepositCalculator.Application.dll
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\DepositCalculator.Application.pdb
+C:\Users\Lesia\Desktop\test_tasks\Quipu\DepositCalculator\DepositCalculator.Application\obj\Debug\net8.0\ref\DepositCalculator.Application.dll
